@@ -1,0 +1,5 @@
+FROM ubuntu
+WORKDIR /normalize
+COPY normalize.sh /bin/
+COPY raw_data.txt .
+RUN chmod +x /bin/normalize.sh
